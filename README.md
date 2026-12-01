@@ -1,5 +1,15 @@
 # Eclectic Array — Sales Trainer
 
+> **Estado: prototipo (junio–agosto 2026), sin desarrollo activo.** La demo pública sigue funcionando, con topes
+> en cada agente de voz de ElevenLabs (1 llamada a la vez y 5 al día); si un agente llegó a su tope, la llamada no
+> conecta hasta el día siguiente. Se conserva como muestra de diseño: drills por tipo de cliente, reporte calificado
+> con salida estructurada y panel de admin.
+>
+> **Lo que haría distinto hoy:** abrir la sesión de voz desde el servidor con signed URL en lugar de exponer el
+> `agent_id` en el cliente; resolver el producto y el primer mensaje en el servidor en vez de aceptar overrides del
+> navegador; calificar cada conversación una sola vez (la primera calificación gana) con rate limit por vendedor; y
+> topes de duración y de llamadas diarias en cada agente desde el primer día.
+
 A voice training app for boutique staff: pick a customer type, pick a product, and practice the sale against a simulated customer (an ElevenLabs agent). Three taps from start to talking. Mobile-first, built for a tablet or phone in hand on the shop floor.
 
 ## Stack
